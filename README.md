@@ -65,9 +65,9 @@ Projetos que fazem parte da minha jornada:
 
 <div align="center">
 
-[<img src="https://github-readme-stats.vercel.app/api?username=Myllena.zg4&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=000000&title_color=B66AFF&icon_color=B66AFF&text_color=FFFFFF" width="48%" />](https://github-readme-stats.vercel.app/api?username=MyllenaZ7&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=000000&title_color=B66AFF&icon_color=B66AFF&text_color=FFFFFF)
+[<img src="https://github-readme-stats.vercel.app/api?username=MyllenaZ7&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=000000&title_color=B66AFF&icon_color=B66AFF&text_color=FFFFFF" width="48%" />](https://github-readme-stats.vercel.app/api?username=MyllenaZ7&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=000000&title_color=B66AFF&icon_color=B66AFF&text_color=FFFFFF)
 
-[<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Myllena.zg4&layout=compact&theme=midnight-purple&hide_border=true&bg_color=000000&title_color=B66AFF&text_color=FFFFFF" width="48%" />](https://github-readme-stats.vercel.app/api/top-langs/?username=MyllenaZ7&layout=compact&theme=midnight-purple&hide_border=true&bg_color=000000&title_color=B66AFF&text_color=FFFFFF)
+[<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Myllena.Z7&layout=compact&theme=midnight-purple&hide_border=true&bg_color=000000&title_color=B66AFF&text_color=FFFFFF" width="48%" />](https://github-readme-stats.vercel.app/api/top-langs/?username=MyllenaZ7&layout=compact&theme=midnight-purple&hide_border=true&bg_color=000000&title_color=B66AFF&text_color=FFFFFF)
 
 </div>
 
